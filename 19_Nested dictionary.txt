@@ -1,0 +1,5 @@
+students = {
+    "S1": {"name": "Sreekanya", "age": 22},
+    "S2": {"name": "Ravi", "age": 23}
+}
+print(students["S1"]["name"])
